@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Online Course Platform</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">LearnStream</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#courses" class="nav-link">Courses</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><button class="nav-btn" onclick="showLogin()">Login</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Learn Coding from Experts</h1>
+            <p class="hero-subtitle">Master programming skills with our comprehensive courses designed for all skill levels. Join thousands of successful students today!</p>
+            <button class="cta-button" onclick="scrollToCourses()">Start Learning</button>
+            <button class="cta-button" onclick="showDemo()">Watch Demo</button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <h2 class="section-title">Why Choose EduLearn?</h2>
+        <div class="features-container">
+            <div class="feature-card">
+                <div class="feature-icon">🎓</div>
+                <h3 class="feature-title">Expert Instructors</h3>
+                <p class="feature-description">Learn from industry professionals with years of real-world experience in software development and programming.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3 class="feature-title">Learn Anywhere</h3>
+                <p class="feature-description">Access your courses on any device, anytime. Our platform is fully responsive and mobile-friendly.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🏆</div>
+                <h3 class="feature-title">Certificates</h3>
+                <p class="feature-description">Get industry-recognized certificates upon course completion to boost your career prospects.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+                <h3 class="feature-title">Community Support</h3>
+                <p class="feature-description">Join a vibrant community of learners and get help from peers and instructors when you need it.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses-section" id="courses">
+        <div class="courses-container">
+            <h2 class="section-title">Popular Courses</h2>
+            <div class="courses-grid" id="coursesGrid">
+                <!-- Courses will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Player Section -->
+    <section class="video-section" id="videoSection">
+        <div class="video-container">
+            <button class="back-button" onclick="goBackToCourses()">← Back to Courses</button>
+            <div class="video-player" id="videoPlayer">
+                <span>Video Player - Click to Play Demo</span>
+            </div>
+            <h2 class="video-title" id="videoTitle">Course Title</h2>
+            <p class="video-description" id="videoDescription">Course description will appear here...</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 EduLearn. All rights reserved. Built with HTML, CSS & JavaScript.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
